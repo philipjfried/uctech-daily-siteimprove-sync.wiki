@@ -16,6 +16,7 @@ This project/website is integrated with Siteimprove found at https://siteimprove
 Then any `UCSB Local Administrator` may perform a full site re-scan as needed outside of the Siteimprove schedule:
 ![UCTech_-_DCI_Score_Dashboard___Dashboard_-_new_crawl](uploads/a32936a7e9d75747816b13624698af0c/UCTech_-_DCI_Score_Dashboard___Dashboard_-_new_crawl.png)
 
+
 Or any Siteimprove user may goto a particular report and request that a particular page be re-scanned:
 ![UCTech_-_DCI_Score_Dashboard___Dashboard_-_page_rescan](uploads/273211f299ebf32affe46d9f1512ddaa/UCTech_-_DCI_Score_Dashboard___Dashboard_-_page_rescan.png)
 
