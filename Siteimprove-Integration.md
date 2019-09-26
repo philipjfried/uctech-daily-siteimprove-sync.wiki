@@ -14,7 +14,7 @@ This project/website is integrated with Siteimprove found at https://siteimprove
   * Any team member with Gitlab access should be able to goto this url and manually press the Play button to create a new mirror of the site on an ad-hoc basis as needed: https://gitlab.id.ucsb.edu/ucsb-collaboration/uctech-daily-siteimprove-sync/pipeline_schedules
 
 Then any `UCSB Local Administrator` may perform a full site re-scan as needed outside of the Siteimprove schedule:
-![UCTech_-_DCI_Score_Dashboard___Dashboard_-_new_crawl](uploads/a32936a7e9d75747816b13624698af0c/UCTech_-_DCI_Score_Dashboard___Dashboard_-_new_crawl.png)
+![UCTech_-_DCI_Score_Dashboard___Dashboard_-_new_crawl](https://github.com/philipjfried/uctech-daily-siteimprove-sync/blob/master/UCTech_-_DCI_Score_Dashboard___Dashboard_-_new_crawl.png)
 
 
 Or any Siteimprove user may goto a particular report and request that a particular page be re-scanned:
